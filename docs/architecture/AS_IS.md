@@ -11,6 +11,6 @@ Recorded 2026-11-21 from the live pack at `C:\Users\jheav\dogestack`. Commit ids
 | Free rules | `doginals.lol/src/lib/drops/dogetcg/alpha.ts` | `30c5f93f` | Hotseat ruleset `dogetcg-alpha-1`. Not inscribed. |
 | Art generator | `drok/` | not wired | `scripts/generate_doge_art.py` is still an empty adapter. Faces on the site are SVG placeholders. |
 
-dogex is chain truth (`dogex.command.dog`, local `:8080`). command.dog broadcasts (`api.command.dog`, local `:3000`). Dig (`dig/`, `@dig/web`) signs. The storefront is `doginals.lol`, served on this PC at `:3080`.
+dogex is chain truth (`dogex.command.dog`, local `:8080`). command.dog broadcasts (`api.command.dog`, local `:3000`). Wow (`wow/`, `@wow/web`) signs. The storefront is `doginals.lol`, served on this PC at `:3080`.
 
 The historical blueprint in `docs/legacy/` is not the rules. The 111-card art manifest is not the checklist. The live checklist is 30 Genesis cards in `doginals.lol/src/lib/drops/dogetcg/genesis.ts` (1,000 packs × 5).
